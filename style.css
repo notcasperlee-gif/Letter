@@ -1,0 +1,19 @@
+.initial-prompt {
+            /* ... existing styles ... */
+            
+            /* ADDED: Set the background image */
+            background-image: url('photo_0.jpg'); /* **CHANGE THE FILENAME HERE** */
+            background-size: cover; 
+            background-position: center;
+            /* Added a semi-transparent black overlay for better text contrast */
+            background-color: rgba(0, 0, 0, 0.4); 
+            background-blend-mode: overlay; 
+            
+            /* ... existing styles ... */
+        }
+
+        /* ADDED: Ensure the text is visible (white) */
+        .initial-prompt h1 {
+            color: white !important; 
+            text-shadow: 0 0 10px rgba(0,0,0,0.8);
+        }
